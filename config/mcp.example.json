@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "rto1024": {
+      "command": "C:\\Python315\\python.exe",
+      "args": ["-m", "rto_mcp"],
+      "env": {
+        "RTO_HOST": "192.168.1.60",
+        "RTO_PORT": "5025",
+        "RTO_MAX_TRANSFER_SAMPLES": "200000000",
+        "RTO_DISPLAY_UPDATE": "1"
+      }
+    }
+  }
+}
