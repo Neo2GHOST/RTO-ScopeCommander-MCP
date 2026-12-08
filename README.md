@@ -1,6 +1,10 @@
 # RTO ScopeCommander MCP — AI control of Rohde & Schwarz RTO oscilloscopes
 
-> 📷 *A photo of the instrument will be added here.*
+<p align="center">
+  <img src="docs/images/rs-rto1024.jpg" alt="Rohde & Schwarz RTO1024 oscilloscope (2 GHz, 10 GSa/s) with probes on CH1–CH3" width="720">
+</p>
+
+<p align="center"><sub>Rohde & Schwarz RTO1024 oscilloscope (2 GHz, 10 GSa/s) with probes on CH1–CH3 — the instrument this server was developed and tested on. Photo: Neo2GHOST.</sub></p>
 
 **RTO ScopeCommander** is a [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that lets an AI
 assistant (Claude Code, Claude Desktop, Cline, Abacus.AI or any other MCP client) operate a **Rohde & Schwarz RTO1024**
